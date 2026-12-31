@@ -189,8 +189,8 @@ function BuyerFit() {
               <br />
               <p>
                 You are looking for a low-cost, short-term domain rather than
-                a long-term, legally cleared brand asset positioned for a
-                specific technology category.
+                a long-term brand asset with no registered or pending USPTO
+                mark, positioned for a specific technology category.
               </p>
               <br />
               <p>
