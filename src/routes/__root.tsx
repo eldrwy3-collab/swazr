@@ -12,7 +12,7 @@ export const Route = createRootRoute({
       {
         name: 'description',
         content:
-          'SWAZR.com is a premier domain asset for autonomous defense systems, drone swarm response, counter-drone technology, AI, and robotics. Available for acquisition at $13,888 USD.',
+          'SWAZR.com is a premier domain asset for autonomous defense systems, drone swarm response, counter-drone technology, AI, and robotics.',
       },
       // Open Graph
       { property: 'og:type', content: 'website' },
@@ -62,39 +62,26 @@ function RootComponent() {
       '@type': 'Brand',
       name: 'SWAZR',
     },
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'USD',
-      lowPrice: '13888',
-      highPrice: '13888',
-      offerCount: '3',
-      offers: [
-        {
-          '@type': 'Offer',
-          name: 'Buy on GoDaddy',
-          url: 'https://www.godaddy.com/domainsearch/find?checkAvailability=true&domainName=swazr.com',
-          price: '13888',
-          priceCurrency: 'USD',
-          availability: 'https://schema.org/InStock',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Buy on Afternic',
-          url: 'https://www.afternic.com/domain/swazr.com',
-          price: '13888',
-          priceCurrency: 'USD',
-          availability: 'https://schema.org/InStock',
-        },
-        {
-          '@type': 'Offer',
-          name: 'Buy on Atom',
-          url: 'https://www.atom.com/domain/swazr.com',
-          price: '13888',
-          priceCurrency: 'USD',
-          availability: 'https://schema.org/InStock',
-        },
-      ],
-    },
+    offers: [
+      {
+        '@type': 'Offer',
+        name: 'Buy on GoDaddy',
+        url: 'https://www.godaddy.com/domainsearch/find?checkAvailability=true&domainName=swazr.com',
+        availability: 'https://schema.org/InStock',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Buy on Afternic',
+        url: 'https://www.afternic.com/domain/swazr.com',
+        availability: 'https://schema.org/InStock',
+      },
+      {
+        '@type': 'Offer',
+        name: 'Buy on Atom',
+        url: 'https://www.atom.com/domain/swazr.com',
+        availability: 'https://schema.org/InStock',
+      },
+    ],
   };
 
   return (

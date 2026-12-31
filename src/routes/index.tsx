@@ -66,8 +66,8 @@ function SwazrLanding() {
           Swift · Warning · Aerial · Zone · Response
         </p>
         <p className="hero-desc">
-          One letter from SWARM. One era ahead. A brand name forged from three
-          ancient civilizations, engineered for the autonomous defense era.
+          On the pattern of SWARM. One era ahead. A brand name forged from three
+          ancient roots, engineered for the autonomous defense era.
         </p>
         <div className="hero-btns">
           <a
@@ -282,22 +282,23 @@ function SwazrLanding() {
                   ʕāzar
                 </div>
               </div>
-              <div className="ph-arrow">→</div>
+              <div className="ph-arrow">+</div>
               <div className="ph-step">
-                <div className="ph-word">SWR + ZR</div>
+                <div className="ph-word">ZAR</div>
                 <div className="ph-label">
-                  Redundant vowels removed
+                  Hebrew Root
                   <br />
-                  E+A → removed / A+A → removed
+                  zar
                 </div>
               </div>
             </div>
             <div className="phonetic-result">
               <div className="phonetic-result-word">SWAZR</div>
               <div className="phonetic-result-label">
-                Five-letter phonetic architecture — stable, resonant,
-                universally pronounceable across Arabic, English, and all major
-                languages
+                SW + AZ + R — each root keeps its leading consonants in order;
+                the vowels drop out. Five-letter phonetic architecture —
+                stable, resonant, universally pronounceable across Hebrew,
+                Arabic, English, and all major languages
               </div>
             </div>
           </div>
@@ -309,13 +310,12 @@ function SwazrLanding() {
         <div className="section-inner">
           <div className="section-eyebrow">Linguistic Heritage</div>
           <h2 className="section-title">
-            Forged From Three Ancient Civilizations
+            Forged From Three Ancient Roots
           </h2>
           <p className="section-sub">
             SWAZR is not a coined word and not a random creation. It is a brand
-            identity forged from ancient linguistic foundations across three
-            civilizations, giving it rare cross-cultural depth, global
-            authority, and natural familiarity in Arabic culture.
+            identity forged from three ancient roots, one Germanic and two
+            Semitic, giving it rare cross-cultural depth and global authority.
           </p>
           <div className="roots-grid">
             <div className="root-card">
@@ -330,30 +330,26 @@ function SwazrLanding() {
               <div className="root-derivation">→ Contributes: SW</div>
             </div>
             <div className="root-card">
-              <div className="root-lang">Semitic — Hebrew</div>
-              <div className="root-original">ʕāzar / zar</div>
-              <div className="root-transliteration">
-                Phonetic: /azar/ + /zar/
-              </div>
+              <div className="root-lang">Hebrew</div>
+              <div className="root-original">עזר · ʕāzar</div>
+              <div className="root-transliteration">Phonetic: /azar/</div>
               <div className="root-meaning">
-                ʕāzar: support, protection, defense. Zar: ally, strategic
-                other, the trusted partner. Two Hebrew roots that define the
-                architecture of alliance and mutual defense.
+                Help, support, protection. The Hebrew root for the aid one
+                power gives another — the architecture of alliance and mutual
+                defense.
               </div>
-              <div className="root-derivation">→ Contributes: AZ + ZR</div>
+              <div className="root-derivation">→ Contributes: AZ</div>
             </div>
             <div className="root-card">
-              <div className="root-lang">Arabic</div>
-              <div className="root-original">zār / ziyāra / zur</div>
-              <div className="root-transliteration">
-                Phonetic: /zur/ /ziyāra/ /zār/
-              </div>
+              <div className="root-lang">Hebrew</div>
+              <div className="root-original">זר · zar</div>
+              <div className="root-transliteration">Phonetic: /zar/</div>
               <div className="root-meaning">
-                To visit with purpose, to reach with intent, purposeful
-                visitation. A concept of deliberate, strategic movement toward
-                a target or destination — deeply resonant in Arabic culture.
+                Stranger, foreigner, the one who comes from outside. The Hebrew
+                word for what a watch must see first — the unfamiliar, before
+                it becomes a threat.
               </div>
-              <div className="root-derivation">→ Contributes: Z + R</div>
+              <div className="root-derivation">→ Contributes: R</div>
             </div>
           </div>
           <div
@@ -373,10 +369,9 @@ function SwazrLanding() {
             >
               This synthesis grants the brand a majestic depth, echoing
               traditions across civilizations. The result is a name that
-              carries the weight of oath, the strength of support and alliance,
-              and the precision of purposeful reach — making it naturally
-              familiar across Arabic, Hebrew, and European cultures
-              simultaneously.{' '}
+              carries the weight of an oath, the strength of support, and the
+              watch a defender keeps on the stranger — making it naturally
+              familiar across Hebrew and European cultures simultaneously.{' '}
               <strong style={{ color: 'var(--white)' }}>
                 Through the Strategic Vowel Elision Rule, these roots are
                 compressed into a five-letter architecture that is stable,
