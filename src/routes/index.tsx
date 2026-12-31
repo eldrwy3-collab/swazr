@@ -83,7 +83,7 @@ function SwazrLanding() {
           </a>
         </div>
         <div className="hero-badges">
-          <span className="hero-badge">USPTO Cleared</span>
+          <span className="hero-badge">No registered or pending USPTO mark</span>
           <span className="hero-badge">Listed on GoDaddy</span>
           <span className="hero-badge">Listed on Afternic</span>
           <span className="hero-badge">Instant Transfer</span>
@@ -149,7 +149,7 @@ function SwazrLanding() {
           </div>
           <div className="stat-item">
             <span className="stat-num">USPTO</span>
-            <div className="stat-label">Zero Conflicts Found</div>
+            <div className="stat-label">No registered or pending mark</div>
           </div>
         </div>
       </div>
@@ -489,7 +489,7 @@ function SwazrLanding() {
       <section className="section" id="usp" style={{ background: 'var(--gray)' }}>
         <div className="section-inner">
           <div className="section-eyebrow">Legal Clearance</div>
-          <h2 className="section-title">USPTO Verified. Zero Conflicts.</h2>
+          <h2 className="section-title">No Registered or Pending USPTO Mark</h2>
           <div className="usp-grid">
             <div className="usp-text">
               <p>
