@@ -100,14 +100,14 @@ function RootDocument({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-XM752PZ42B"></script>
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-R09MQVXLWC"></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              gtag('config', 'G-XM752PZ42B');
+              gtag('config', 'G-R09MQVXLWC');
             `,
           }}
         />
