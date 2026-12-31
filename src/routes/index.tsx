@@ -500,10 +500,9 @@ function SwazrLanding() {
               </p>
               <br />
               <p>
-                This ensures full legal compliance and intellectual property
-                protection for the acquiring party. SWAZR is legally clear,
-                globally available, and ready for full brand deployment from
-                day one of acquisition.
+                The check covers the trademark register only: no registered or
+                pending mark for SWAZR, and the name is available to acquire
+                now. Nothing beyond the trademark position is asserted here.
               </p>
               <br />
               <a
@@ -527,7 +526,7 @@ function SwazrLanding() {
             <div className="usp-badges">
               {[
                 {
-                  status: 'CLEAR',
+                  status: 'NO USPTO MARK',
                   title: 'USPTO Trademark Search',
                   sub: 'No conflicting registered or pending trademarks',
                 },
