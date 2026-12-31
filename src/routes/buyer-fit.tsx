@@ -102,12 +102,12 @@ function BuyerFit() {
               {
                 num: '05 — Fit',
                 title: 'Domain Investors',
-                desc: 'Investors who recognize a USPTO-clear, linguistically engineered, single-word .com in a category projected for sustained growth through the 2030s.',
+                desc: 'Investors who recognize a linguistically engineered, single-word .com with no registered or pending USPTO mark, in a category projected for sustained growth through the 2030s.',
               },
               {
                 num: '06 — Fit',
                 title: 'Brand & Naming Agencies',
-                desc: 'Agencies sourcing a rare, pre-cleared asset for a client in the defense, aerospace, or autonomous technology sector.',
+                desc: 'Agencies sourcing a rare asset with no registered or pending USPTO mark for a client in the defense, aerospace, or autonomous technology sector.',
               },
             ].map(({ num, title, desc }) => (
               <div key={num} className="uc-item">
@@ -146,7 +146,7 @@ function BuyerFit() {
               <div className="fw-category">Brand Priorities</div>
               {[
                 'Wants a short, five-letter, globally pronounceable name',
-                'Needs a name that is USPTO-clear and legally deployable now',
+                'Needs a name with no registered or pending USPTO mark, legally deployable now',
                 'Values a brand story with linguistic and historical depth',
               ].map((item) => (
                 <div key={item} className="fw-item">
