@@ -101,76 +101,13 @@ function RootDocument({ children }: { children: ReactNode }) {
       <head>
         <HeadContent />
         <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('consent', 'default', {
-                ad_storage: 'denied',
-                ad_user_data: 'denied',
-                ad_personalization: 'denied',
-                analytics_storage: 'denied'
-              });
-              (function () {
-                var KEY = 'swazr-consent';
-                function stored() {
-                  try { return window.localStorage.getItem(KEY); } catch (e) { return null; }
-                }
-                function loadGA() {
-                  if (document.getElementById('ga4-script')) return;
-                  var s = document.createElement('script');
-                  s.id = 'ga4-script';
-                  s.async = true;
-                  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-R09MQVXLWC';
-                  document.head.appendChild(s);
-                  gtag('js', new Date());
-                  gtag('config', 'G-R09MQVXLWC');
-                }
-                function choose(value) {
-                  try { window.localStorage.setItem(KEY, value); } catch (e) {}
-                  if (value === 'granted') {
-                    gtag('consent', 'update', { analytics_storage: 'granted' });
-                    loadGA();
-                  } else {
-                    gtag('consent', 'update', { analytics_storage: 'denied' });
-                  }
-                  document.documentElement.removeAttribute('data-consent');
-                }
-                window.__swazrConsent = choose;
-                var choice = stored();
-                if (choice === 'granted') {
-                  gtag('consent', 'update', { analytics_storage: 'granted' });
-                  loadGA();
-                } else if (choice !== 'denied') {
-                  document.documentElement.setAttribute('data-consent', 'pending');
-                }
-                document.addEventListener('DOMContentLoaded', function () {
-                  var accept = document.getElementById('consent-accept');
-                  var decline = document.getElementById('consent-decline');
-                  if (accept) accept.addEventListener('click', function () { choose('granted'); });
-                  if (decline) decline.addEventListener('click', function () { choose('denied'); });
-                });
-              })();
-            `,
-          }}
+          defer
+          src="https://cloud.umami.is/script.js"
+          data-website-id="4f163772-5561-46ce-a0c4-e87824bdbdc8"
         />
       </head>
       <body>
         {children}
-        <div id="consent-banner" role="region" aria-label="Analytics consent">
-          <p>
-            This page counts visits with Google Analytics. Nothing is measured
-            unless you accept.
-          </p>
-          <div className="consent-actions">
-            <button type="button" id="consent-decline">
-              Decline
-            </button>
-            <button type="button" id="consent-accept">
-              Accept
-            </button>
-          </div>
-        </div>
         <ScrollRestoration />
         <Scripts />
       </body>
